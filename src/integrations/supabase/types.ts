@@ -325,6 +325,7 @@ export type Database = {
       search_pdf_chunks: {
         Args: {
           filter_pdf_id?: string
+          filter_user_id: string
           match_count: number
           match_threshold: number
           query_embedding: string
